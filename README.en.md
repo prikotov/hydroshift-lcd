@@ -35,7 +35,8 @@ The tools follow the canonical lian-li-linux init sequence (open → 10 s
 pause → firmware → handshake → background reader → mode=1). Requires
 `ffmpeg` for H.264 modes.
 
-## Key findings (full details in the docs)
+## Key findings (full details in the docs; symptoms & fixes in
+[TROUBLESHOOTING](docs/TROUBLESHOOTING.en.md))
 
 - **No vendor spec exists.** Everything was reverse-engineered from
   firmware disassembly (ARM, unsigned images — only a header magic is

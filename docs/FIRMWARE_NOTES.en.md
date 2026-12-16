@@ -90,7 +90,8 @@ Key observations:
 - **Live A/B on one unit: a freshly flashed 0.7 does NOT show the
   static-image brightness oscillation ("cross-fade wave"); 1.2 and 1.3
   show it immediately.** The defect was introduced between 0.7 and 1.2.
-  See [FIRMWARES](../firmware/FIRMWARES.en.md) for downgrade links.
+  See [FIRMWARES](../firmware/FIRMWARES.en.md) for downgrade links and
+[TROUBLESHOOTING](TROUBLESHOOTING.en.md) for the practical story.
 
 ## Display-related live findings (valid for the whole family)
 
