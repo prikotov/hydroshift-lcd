@@ -1,7 +1,7 @@
 # hydroshift-lcd
 
-Linux tools & reverse-engineering docs for the Lian Li HydroShift LCD AIO
-screen (0416:7398).
+Linux tools & reverse-engineering docs for the LIAN LI HYDROSHIFT LCD
+360SW AIO screen (USB 0416:7398).
 
 ![HydroShift LCD on the test rig, running this headless monitor](media/nserv-rig.webp)
 

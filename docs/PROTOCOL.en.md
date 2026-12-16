@@ -1,4 +1,4 @@
-# Lian Li HydroShift LCD (0416:7398) — protocol specification
+# LIAN LI HYDROSHIFT LCD 360SW (0416:7398) — protocol specification
 
 Compiled from two independent reverse-engineered implementations that were
 cross-checked byte by byte against each other, then verified against the
@@ -19,7 +19,7 @@ Reference implementations:
 
 | USB PID | Variant | Notes |
 |---|---|---|
-| 0x7398 | HydroShift LCD (360S/N white) | fan control present |
+| 0x7398 | HydroShift LCD 360SW | fan control present |
 | 0x7399 | HydroShift LCD RGB (360R) | fan PWM remap 10..100 → 12..95 |
 | 0x739A | HydroShift LCD TL | no fan control |
 | 0x7391 | Galahad II LCD | same protocol |

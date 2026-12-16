@@ -1,8 +1,8 @@
 # hydroshift-lcd
 
 Linux-инструменты и реверс-документация для экрана СЖО
-**Lian Li HydroShift LCD** (USB `0416:7398`; у Galahad II LCD/Vision и
-HydroShift RGB/TL тот же протокол).
+**LIAN LI HYDROSHIFT LCD 360SW** (USB `0416:7398`; у Galahad II
+LCD/Vision и HydroShift RGB/TL тот же протокол).
 
 Документация на двух языках: русский и английский (`*.ru.md` / `*.en.md`).
 

@@ -1,4 +1,4 @@
-# Спецификация обмена с LCD Lian Li HydroShift (0416:7398)
+# Спецификация обмена с LCD LIAN LI HYDROSHIFT LCD 360SW (0416:7398)
 
 Составлено из двух независимых реверс-реализаций, сверенных байт-в-байт
 друг с другом, затем проверено дизассемблированием прошивки
@@ -18,7 +18,7 @@ lian-li-linux #166/#180: поток H.264 на прошивке 1.3 «without fl
 
 | USB PID | Вариант | Примечание |
 |---|---|---|
-| 0x7398 | HydroShift LCD (360S/N white) | fan control есть |
+| 0x7398 | HydroShift LCD 360SW | fan control есть |
 | 0x7399 | HydroShift LCD RGB (360R) | fan PWM ремап 10..100 → 12..95 |
 | 0x739A | HydroShift LCD TL | без fan control |
 | 0x7391 | Galahad II LCD | тот же протокол |

@@ -1,7 +1,7 @@
 # hydroshift-lcd
 
 Linux tools and reverse-engineering documentation for the
-**Lian Li HydroShift LCD** AIO cooler screen (USB `0416:7398`;
+**LIAN LI HYDROSHIFT LCD 360SW** AIO cooler screen (USB `0416:7398`;
 Galahad II LCD/Vision and HydroShift RGB/TL use the same protocol).
 
 Docs are provided in **English** and **Russian** (`*.en.md` / `*.ru.md`).
