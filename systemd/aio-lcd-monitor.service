@@ -1,0 +1,28 @@
+# Example systemd unit for the headless LCD monitor.
+# Install: copy aio_lcd.py to /opt/aio_lcd.py, adjust paths below, then
+#   sudo cp systemd/aio-lcd-monitor.service /etc/systemd/system/
+#   sudo systemctl daemon-reload && sudo systemctl enable --now aio-lcd-monitor
+#
+# Scheme: one standalone H.264 keyframe (baseline) every 2 s, then silence —
+# the panel holds the last decoded frame; minimal CPU (~0.7% of one core).
+#
+# NOTE: on firmware 0.7 the reset command (0x8E) never answers, so the
+# monitor runs with --no-reset. On firmware 1.2+ you may remove --no-reset.
+
+[Unit]
+Description=HydroShift LCD headless monitoring (aio_lcd.py monitor h264)
+After=multi-user.target
+StartLimitIntervalSec=300
+StartLimitBurst=3
+
+[Service]
+# keyint=1: every frame is a standalone IDR (no deltas).
+# WARNING: do NOT combine keyint=1 with frequent deltas on <0.7 firmware.
+Environment=AIO_KEYINT=1
+Type=simple
+ExecStart=/usr/bin/python3 /opt/aio_lcd.py monitor h264 --no-reset --refresh 2 --burst 1
+Restart=on-failure
+RestartSec=15
+
+[Install]
+WantedBy=multi-user.target

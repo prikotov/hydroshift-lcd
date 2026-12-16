@@ -6,6 +6,8 @@ Galahad II LCD/Vision and HydroShift RGB/TL use the same protocol).
 
 Docs are provided in **English** and **Russian** (`*.en.md` / `*.ru.md`).
 
+![HydroShift LCD on the test rig, running this headless monitor](media/nserv-rig.webp)
+
 ## What's here
 
 | Path | Content |
@@ -17,6 +19,13 @@ Docs are provided in **English** and **Russian** (`*.en.md` / `*.ru.md`).
 | [`tools/aio_lcd.py`](tools/aio_lcd.py) | Single-file tool: status, static JPEG, H.264 stream, headless monitor |
 | [`tools/aio_vendor.py`](tools/aio_vendor.py) | Reproduces the native L-Connect streaming scenario (reference) |
 | [`tools/aio_fw.py`](tools/aio_fw.py) | Firmware verify / status / flash **from Linux** (incl. downgrade) |
+
+## Headless monitor service
+
+`systemd/aio-lcd-monitor.service` — a ready example unit for the scheme
+we run in production: one standalone H.264 keyframe every 2 s, nothing in
+between (panel holds the last frame; ~0.7% of one CPU core). See the file
+for install instructions and firmware notes.
 
 ## Quick start
 
