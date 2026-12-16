@@ -1,16 +1,26 @@
 # Firmware images for Lian Li HydroShift LCD (pid 7398)
 
-All links are **official Lian Li CDN** URLs. Files are vendor-signed-free
-bin images (see [FIRMWARE_NOTES](../docs/FIRMWARE_NOTES.en.md) for the
-image structure and upgrade protocol). We do not redistribute the binaries
-here; download them from the links below and verify SHA-256.
+The images are **official Lian Li firmware**, redistributed here for
+convenience (all hashes below are verified). They are unsigned bin images
+(see [FIRMWARE_NOTES](../docs/FIRMWARE_NOTES.en.md) for the structure and
+upgrade protocol). The files live in [`bin/`](bin/); the original official
+CDN links are kept below for provenance.
 
-| Version | Version string | Build date | SHA-256 |
-|---|---|---|---|
-| 0.6 | `N9,01,HS,SQ,HydroShift,V3.0B.026,0.6` | Oct 18 2024 | `053455e908fc0ee0293fb7d242da86b7c7f706610041414142f7df18a11b8597` |
-| 0.7 | `N9,01,HS,SQ,HydroShift,V3.0B.02C,0.7` | Oct 22 2024 | `6946a44aae236310ca1bd9bcf97be8aea0f7c86b16a670cc94c00b64dcb2589e` |
-| 1.2 | `N9,01,HS,SQ,HydroShift,V3.0C.008,1.2` | Aug 6 2025 | `0b26462620ebd79124d0ac534ec3f75d20e13f736d91f26c6ab136688e372902` |
-| 1.3 | `N9,01,HS,SQ,HydroShift,V3.0C.013,1.3` | (latest known) | `2eb94655992f73c0faa551318e315b42b2b1e6b68fe6fb5ed6895f289f896cc3` |
+| Version | Version string | Build date | SHA-256 | File |
+|---|---|---|---|---|
+| 0.6 | `N9,01,HS,SQ,HydroShift,V3.0B.026,0.6` | Oct 18 2024 | `053455e9…18a11b8597` | [bin/fw7398_v0.6_V300B026.bin](bin/fw7398_v0.6_V300B026.bin) |
+| 0.7 | `N9,01,HS,SQ,HydroShift,V3.0B.02C,0.7` | Oct 22 2024 | `6946a44a…dcb2589e` | [bin/fw7398_v0.7_V300B02C.bin](bin/fw7398_v0.7_V300B02C.bin) |
+| 1.2 | `N9,01,HS,SQ,HydroShift,V3.0C.008,1.2` | Aug 6 2025 | `0b264626…36688e372902` | [bin/fw7398_v1.2_V300C008.bin](bin/fw7398_v1.2_V300C008.bin) |
+| 1.3 | `N9,01,HS,SQ,HydroShift,V3.0C.013,1.3` | (latest known) | `2eb94655…5ed6895f289f896cc3` | [bin/fw7398_v1.3_V300C013.bin](bin/fw7398_v1.3_V300C013.bin) |
+
+Full SHA-256 values (verify after download):
+
+```
+053455e908fc0ee0293fb7d242da86b7c7f706610041414142f7df18a11b8597  fw7398_v0.6_V300B026.bin
+6946a44aae236310ca1bd9bcf97be8aea0f7c86b16a670cc94c00b64dcb2589e  fw7398_v0.7_V300B02C.bin
+0b26462620ebd79124d0ac534ec3f75d20e13f736d91f26c6ab136688e372902  fw7398_v1.2_V300C008.bin
+2eb94655992f73c0faa551318e315b42b2b1e6b68fe6fb5ed6895f289f896cc3  fw7398_v1.3_V300C013.bin
+```
 
 ## Download links
 
@@ -19,6 +29,8 @@ here; download them from the links below and verify SHA-256.
 - 1.2: `https://lianli-update-2025.lianli-cn.com/lianli-l3-update/HH003CHS_N926HSSQ_HydroShift_V300C008_pid7398.bin`
 - 1.3: shipped with L-Connect 3 (file `fw7398.bin` inside the installer;
   also served from the vendor CDN). 1.3 is the latest known firmware for pid 7398.
+  The copy in [bin/](bin/) is renamed to `fw7398_v1.3_V300C013.bin` for clarity;
+  the SHA-256 matches the vendor file.
 
 ## Notes
 

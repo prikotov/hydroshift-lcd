@@ -67,9 +67,10 @@ pause → firmware → handshake → background reader → mode=1). Requires
 
 ## Disclaimer
 
-Firmware images are property of Lian Li; this repository links to the
-official CDN and does not redistribute binaries. Flashing third-party or
-modified firmware can brick your device — you do this at your own risk.
+Firmware images are property of Lian Li; this repository redistributes the
+official vendor binaries alongside the official CDN links (SHA-256
+verified). Flashing third-party or modified firmware can brick your
+device — you do this at your own risk.
 The protocol documentation is based on reverse engineering, not on
 official documentation; errors are possible.
 
