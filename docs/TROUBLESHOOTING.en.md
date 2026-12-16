@@ -25,6 +25,12 @@ Companions: [PROTOCOL](PROTOCOL.en.md), [FIRMWARE_NOTES](FIRMWARE_NOTES.en.md),
   and reworked the display pipeline state; the two half-buffers are
   managed in a way that produces visible cross-fading. Exact node not
   behaviorally proven, but the version A/B is unambiguous.
+Photo example (same unit, same scene, same screen content):
+
+| Firmware 1.2 — flicker / ghosting | Firmware 0.7 — clean |
+|---|---|
+| ![flicker on fw 1.2](../media/fw12_flicker.jpg) | ![clean on fw 0.7](../media/fw07_clean.jpg) |
+
 - **Fix that works: downgrade to firmware 0.7.**
   `sudo python3 tools/aio_fw.py flash fw7398_v0.7_V300B02C.bin --yes`.
   See [FIRMWARES](../firmware/FIRMWARES.en.md). Downgrade is safe:
